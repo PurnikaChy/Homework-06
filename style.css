@@ -1,0 +1,68 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: o;
+}
+h1, h2, h3, h4, h5, h6, p, a,.parent_ul, ol, li{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+.parent_ul,ol{
+    list-style-type:none;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    max-width: 1300px;
+    margin: auto;
+    background-color: antiquewhite;
+}
+nav{
+    background-color: antiquewhite;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1) ;
+}
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    color: brown;
+}
+nav .parent_ul li ul{
+    white-space: nowrap;
+    display: block; 
+    width: 100%;
+}
+nav ul li a{
+    display: inline-block;
+    padding: 12px 15px;
+    color: rgb(114, 21, 21);
+    font-size: 14px;
+    font-weight: 600;
+}
+nav .parent_ul li a:hover{
+    color: chocolate;
+}
+nav .parent_ul li:first-child{
+    position: relative;
+}
+nav .parent_ul li:first-child ul{
+    background-color: white;
+    position: absolute;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0);
+    width: 220px
+    top: 100%
+    left: 0;
+    visibility: hidden;
+}
+nav .parent_ul li:first-child:hover ul{
+    top: 40px;
+    visibility: visible;
+    transition: 0.3s;
+}
+nav .parent_ul li:first-child ul li a:hover{
+    background-color: greenyellow;
+}
